@@ -1,6 +1,5 @@
 const mongoose = require('mongoose');
 
-// Inventory Schema only - Product schema is defined in products.js
 const inventorySchema = new mongoose.Schema({
     product: {
         type: mongoose.Schema.Types.ObjectId,
